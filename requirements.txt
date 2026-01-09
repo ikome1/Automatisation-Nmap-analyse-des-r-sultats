@@ -1,0 +1,18 @@
+# Automatisation Nmap + Analyse des Résultats
+# Prérequis: Nmap doit être installé sur le système
+
+# Python 3.6+ requis
+# Modules utilisés (inclus dans Python standard):
+# - subprocess (pour lancer Nmap)
+# - xml.etree.ElementTree (pour parser les résultats XML)
+# - json (pour générer les rapports JSON)
+# - argparse (pour les arguments en ligne de commande)
+# - os, sys, datetime, re (bibliothèques standard)
+# - typing (pour les annotations de type)
+
+# Installation de Nmap:
+# - macOS: brew install nmap
+# - Linux (Debian/Ubuntu): apt-get install nmap
+# - Linux (RedHat/CentOS): yum install nmap
+# - Windows: Télécharger depuis https://nmap.org/download.html
+
